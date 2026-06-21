@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VANE NAIS</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script src="https://elfsightcdn.com/platform.js" async></script>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>BIENVENIDO</h1>
+
+<ul>
+
+<li><a href="#" onclick="mostrarSeccion('inicio'); return false;">Inicio</a></li>
+
+<li><a href="#" onclick="mostrarSeccion('galeria'); return false;">Galería</a></li>
+
+<li><a href="#" onclick="mostrarSeccion('servicios'); return false;">Servicios</a></li>
+
+<li><a href="#" onclick="mostrarSeccion('calendario'); return false;">Calendario</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Sección Inicio -->
+
+<section id="inicio" class="modulo activo">
+
+  <div class="hero">
+    <div class="contenido">
+      <h2>AGENDA TU CITA</h2>
+      <div class="contactos-inicio">
+        <a href="https://wa.me/573102121007" target="_blank" class="boton-contacto whatsapp">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsApp</span>
+          <strong>+57 310 212 1007</strong>
+        </a>
+        <a href="https://www.tiktok.com/@vanenails35?_r=1&_t=ZS-97NZY9h8g0T" target="_blank" class="boton-contacto tiktok">
+          <i class="fab fa-tiktok"></i>
+          <span>TikTok</span>
+          <strong>@vanenails35</strong
+            >
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección Galería -->
+
+<section id="galeria" class="modulo">
+
+<div class="seccion">
+
+  <!-- Elfsight Instagram feed (reemplaza por tu app si es necesario) -->
+  <div class="elfsight-app-50001601-7a44-4a3a-9b1b-6f42f2027fbe" data-elfsight-app-lazy></div>
+
+  <!-- Elemento decorativo sutil -->
+  <div class="galeria-decor" aria-hidden="true">
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+      </defs>
+    </svg>
+  </div>
+
+  <!-- Fallback: si el feed no carga, mostramos enlace a Instagram -->
+  <div class="galeria-fallback">
+    <p class="galeria-sub">Si no ves el feed, visita nuestro Instagram para ver más trabajos.</p>
+    <a href="https://www.instagram.com/vane_nails27" target="_blank" class="instagram-btn"><i class="fab fa-instagram"></i> Ver Instagram</a>
+  </div>
+
+</div>
+
+</section>
+
+<!-- Sección Servicios -->
+
+<section id="servicios" class="modulo">
+
+<div class="seccion servicios-seccion">
+
+  <div class="servicios-presentacion">
+    <span class="section-label">Servicios exclusivos</span>
+    <h2>Servicios de uñas que cuentan tu estilo</h2>
+    <p>Diseños originales, acabados brillantes y actitud femenina para cada ocasión. Inspírate en la galería y convierte tus uñas en la mejor versión de tu look.</p>
+  </div>
+
+  <div class="servicios-grid">
+    <article class="servicio-card card-color1">
+      <div class="card-icon"><i class="fas fa-hand-sparkles"></i></div>
+      <h3>Manicure artística</h3>
+      <p>Diseños detallados con combinación de colores, glitter y formas únicas pensadas para ti.</p>
+    </article>
+
+    <article class="servicio-card card-color2">
+      <div class="card-icon"><i class="fas fa-gem"></i></div>
+      <h3>Uñas de gel</h3>
+      <p>Durabilidad extrema, brillo intenso y una forma perfecta que se mantiene por semanas.</p>
+    </article>
+
+    <article class="servicio-card card-color3">
+      <div class="card-icon"><i class="fas fa-palette"></i></div>
+      <h3>Decoración personalizada</h3>
+      <p>Stickers, degradados, piedras y detalles exclusivos para un diseño realmente único.</p>
+    </article>
+
+    <article class="servicio-card card-color4">
+      <div class="card-icon"><i class="fas fa-seedling"></i></div>
+      <h3>Cuidado y estilo</h3>
+      <p>Tratamientos de uñas y cutículas que aseguran salud, suavidad y una apariencia profesional.</p>
+    </article>
+  </div>
+
+  <div class="servicios-nota">
+    <p>Incluye asesoría de color, elección de formas y acabados. El servicio está diseñado para que salgas con uñas hermosas, saludables y llenas de personalidad.</p>
+  </div>
+
+</div>
+
+</section>
+
+<script src="https://elfsightcdn.com/platform.js" async></script>
+
+<!-- Botón flotante de Instagram -->
+<a href="https://www.instagram.com/vane_nails27" target="_blank" class="instagram-float" aria-label="Seguir en Instagram">
+  <i class="fab fa-instagram"></i>
+</a>
+
+<!-- Sección Calendario -->
+<section id="calendario" class="modulo">
+  <div class="seccion">
+    <div class="calendario-contenedor">
+      <h2>Calendario</h2>
+      <p class="galeria-sub">Selecciona un día para ver disponibilidad</p>
+
+      <div class="calendar" id="calendar"></div>
+
+      <p class="nota-cal">Días marcados en rojo: ocupados. Verdes: disponibles.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+
+function mostrarSeccion(id) {
+
+  const modulos = document.querySelectorAll('.modulo');
+
+  modulos.forEach(modulo => modulo.classList.remove('activo'));
+
+  document.getElementById(id).classList.add('activo');
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
